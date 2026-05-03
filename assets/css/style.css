@@ -1,0 +1,92 @@
+*{ 
+  margin: 0;
+  padding: 0;
+  box-sizing:border-box;
+ } 
+
+body{ 
+    background-color: #ededed;
+}
+
+
+#todolist li strong{
+    font-size : 24px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*#todoList li {
+    display: flex;
+    justify-content: space-between;
+}
+
+body { 
+    background-color: #ededed;
+}
+#todoList li strong {
+    font-size: 20px;
+}
+*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
